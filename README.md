@@ -39,3 +39,14 @@ I have always been passionate about exploring new cultures and landscapes. The f
 
 > "Butta bomma butta bomma nannu suthukoovve... Zindagike ranguladdavve."
 > *— Ramajogayya Sastry*
+
+---
+## Code Snippet
+
+The following Python code snippet is used for a common programming task, such as creating a simple loop or function, which I found in the Pieces collection.
+
+```python
+# Replace this comment with the 6th snippet from the Python group
+# at [https://code.pieces.app/collections](https://code.pieces.app/collections)
+def my_function():
+    print("Hello from a function")
