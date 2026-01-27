@@ -30,3 +30,12 @@ I have always been passionate about exploring new cultures and landscapes. The f
 | Paris, France | To visit the Louvre and see historical architecture. | 4,800 | $2,800 |
 | Santorini, Greece | To enjoy the beautiful views of the Aegean Sea. | 5,500 | $3,000 |
 | New York City, USA | To see a Broadway show and explore Central Park. | 1,200 | $2,000 |
+
+---
+## Favorite Song Lyrics
+
+> "First things first, I'ma say all the words inside my head. I'm fired up and tired of the way that things have been."
+> *— Imagine Dragons*
+
+> "Butta bomma butta bomma nannu suthukoovve... Zindagike ranguladdavve."
+> *— Ramajogayya Sastry*
