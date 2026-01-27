@@ -16,3 +16,5 @@ I really enjoy listening to their music because they have a **unique sound** and
 * The Alchemist book 
 * Atomic Habits book 
 * The Great Gats book 
+
+[Visit my Favorite Location](MyLocation.md)
